@@ -1,8 +1,8 @@
 # سيف براندو | Seif Brando (SHIFT CUT)
 
-Seif Brando is a video editor and film director based in Alexandria, Egypt, with 12+ years in commercials, motion graphics and AI-integrated production. SHIFT CUT.
+Seif Brando is a video editor and film director in Alexandria, Egypt, with 12+ years of editing experience in television and satellite channels, plus commercials, motion graphics and AI-integrated production. Head of Editing at Sharm El Sheikh Media Agency. SHIFT CUT.
 
-سيف براندو، مونتير ومخرج أفلام من الإسكندرية، خبرة +12 سنة في الإعلانات والموشن جرافيك والإنتاج المدمج بالذكاء الاصطناعي.
+سيف براندو، مونتير ومخرج أفلام من الإسكندرية، خبرة +12 سنة في مونتاج التلفزيون والقنوات الفضائية، والإعلانات والموشن جرافيك والإنتاج المدمج بالذكاء الاصطناعي. رئيس قسم المونتاج في وكالة شرم الشيخ للإعلام. SHIFT CUT.
 
 ## Links
 
